@@ -1,8 +1,8 @@
 On this page you will find a list of all 
 
 # Item Entry Lists
-* [[Items>Equipped|Equipped]] : This consists of weapons, tools, and other items that are primarily held in the hand.
-* [[Items>Misc]] : This consists of items that are not equipped into slots and may include materials.
+* [[Equipable|Items>Equipable]] : This consists of weapons, tools, and other items that are primarily held in the hand.
+* [[Items\Misc]] : This consists of items that are not equipped into slots and may include materials.
 * [[Items>Consumable]] : This consists of items that are can be consumed (permanently or limited).
 * [[Items>Belt-Slot]] : This consists of belts and other items that can be worn around the waist.
 * [[Items>Body-Slot]] : This consists of body wraps, cassocks, corsets, dusters, harnesses, robes, vestments and any other article of clothing that can be worn on the body.
