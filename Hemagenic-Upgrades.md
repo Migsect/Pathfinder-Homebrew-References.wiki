@@ -1,8 +1,7 @@
 **Aura** faint presence; **CL** N/A; **Slot** Misc; **Price** N/A; **Weight** 0.5-lb/ea.
 
 ## Description
-
-Hemagenic weapons have a variety of upgrade modules to choose from.  Some augment their power while others may change their behaviors.
+These small gem-like objects have a male port on them that can be inserted onto hemagenic weapons to improve the weapons' qualities.
 
 It should be noted that upgrades cannot be switched out when the weapon is in use.  Doing so may disrupt the weapon and cause more damage than was intended.
 
@@ -28,7 +27,7 @@ The caster-level of the amplifier is three-times the bonus it applies.  When con
 
 Applies the special ability to the weapon.  
 
-Transmuters may only be installed in flow amplifiers at or below their rank.
+Transmuters may only be installed in flow amplifiers at or below their rank.  Their price is equal to double their value listed in the table linked to below.  If an equivalent enhancement modifier is provided, its cost will be the same as an equivalent flow-amplifier.
 
 For a list of weapon special abilities and their level check out this [page](http://www.d20pfsrd.com/Magic-items/magic-weapons/#table-plus1-weapon-abilities)
 
