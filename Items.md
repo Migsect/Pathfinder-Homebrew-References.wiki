@@ -11,7 +11,7 @@ On this page you will find a list of all
 * [[Items>Feet-Slot]] : This consists of boots, horseshoes, sandals, shoes, slippers, and other items that can be worn on the feet.
 * [[Items>Hands-Slot]] : This consists of gauntlets, gloves, and other items that can worn on the hands.
 * [[Items>Rings-Slot]] : this consists of rings and other items that can be worn on fingers.
-* [[Items/Head-Slot]] : This consists of circlets, crowns, hats, helms, hoods, masks, and other items that can be worn on the head.
+* [[Items>Head-Slot]] : This consists of circlets, crowns, hats, helms, hoods, masks, and other items that can be worn on the head.
 * [[Items>Headband-Slot]] : This consists of bands, headbands, laurels, phylacteries, and other non-head slot items that can be worn around the forehead.
 * [[Items>Neck-Slot]] : This consists of amulets, brooches, medallions, necklaces, periapts, scarabs, and other items that can be worn around the neck or fastened to a cloak.
 * [[Items>Shoulders-Slot]] : This consists of capes, cloaks, cords, mantels, pauldrons, shawls, stoles, wings, and other items that can be worn on the shoulders.
