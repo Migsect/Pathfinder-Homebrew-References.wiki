@@ -1,4 +1,4 @@
-**Aura** faint presence; **CL** N/A; **Slot** Misc; **Price** N/A; **Weight** 0.5-lb/ea.
+**Aura** faint presence; **CL** N/A; **Slot** Misc; **Price** N/A; **Weight** 0.2-lb/ea.
 
 ## Description
 These small gem-like objects have a male port on them that can be inserted onto hemagenic weapons to improve the weapons' qualities.
