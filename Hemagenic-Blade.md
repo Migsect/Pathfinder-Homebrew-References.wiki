@@ -1,4 +1,4 @@
-**Aura** faint presence; **CL** 1st; **Slot** Equipped; **Price** 100 gp; **Weight** 1-lb.
+**Aura** faint presence; **CL** 1st; **Slot** Equipped; **Price** 500 gp; **Weight** 1-lb.
 
 ## Description
 This is a strange weapon made of a [[dark grey metal|Anima Alloy]] that merely consists of a handle, a gripping switch, and a turn-dial.  The dial is on the top of the handle that can be turned to different settings depicted by pictures of various swords.  
