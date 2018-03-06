@@ -1,5 +1,6 @@
 Pseudo-Levels are very much like normal levels, but with some significant differences:
 * Pseudo-Levels in a class do not grant hit-dice, base-attack-bonus, will-saves, fort-saves, or refl-save bonuses.
+  * Anything that is gained on a level basis are not granted.
 * For rules that depend on the level of a character, pseudo-levels do not contribute to those levels.
 * Pseudo-Levels and their side-effects cannot be for requirements of feats or other classes.
 * Characters must first achieve the level normally and cannot take the level after a pseudo-level. Pseudo-levels then will advance to the next level.
