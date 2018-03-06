@@ -2,7 +2,7 @@
 
 Steam engines make use of a heat source and water to generate work to drive the train forward.  They have many moving parts and are in general the easier and cheaper engines to operate, however they tend to require more resource management as well as a water.
 
-|Tier|Max-Speed (mph -vfps)|Accel(mi/hr/s)|Water(gal)/hr|Fuel(lbs)/hr (Coal)|Fuel Buffer|Cost(gp)|
+|Tier|Max-Speed (mph - fps)|Accel(mi/hr/s)|Water(gal)/hr|Fuel(lbs)/hr (Coal)|Fuel Buffer|Cost(gp)|
 |---|---|---|---|---|---|---|
 |1|20 - 30|1|2k|4k|200|100|
 |2|30 - 45|2|3k|6k|300|175|
