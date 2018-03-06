@@ -71,3 +71,27 @@ A locomotive has the following parts that can be upgraded or modified:
 * [[Locomotive Engine]] (Determines acceleration and max-speed)
 * [[Locomotive Storage]] (Determines water, fuel, or energy storage)
 * [[Locomotive Instruments]] (Determines ease of use as well as some combat maneuvers)
+
+#### [[Tenders|Tender Chassis]]
+
+Tenders are used to store additional fuel and water.  A tender can store 18-spaces worth of fuel and one water tank of any size.  There are four types of tenders, all based on armor.  Tenders all above bare bones protect their fuel.
+
+#### Passenger Cars
+
+Cars can be specialized as rooms, however they come in four types based on the amount of armor they use.  Cars can be adjusted and customized just as one adjusts and customizes their rooms.
+
+Passenger Cars come in a variety of shapes and sizes, as well as differing degrees of protection:
+* [[Passenger Car, Short]]
+* [[Passenger Car, Medium]]
+* [[Passenger Car, Long]]
+* [[Passenger Car, Double Decker]]
+
+#### Freight Cars
+
+Freight cars are extremely bar bones cars and are specialized to hold a type of cargo.
+
+The following are the varieties of freight cars:
+* [[Freight Car, Flatbed]]
+* [[Freight Car, Cargo]]
+* [[Freight Car, Hopper]]
+* [[Freight Car, Tank]]
