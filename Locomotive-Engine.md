@@ -44,8 +44,8 @@ The driver of the engine may make a Craft (Alchemy) check to increase the accele
 
 |DC Miss|Damage|
 |---|---|
-|10||2d8|
-|15|48|
+|10|2d8|
+|15|4d8|
 |20|6d8|
 |25|8d8|
 |30|10d8|
