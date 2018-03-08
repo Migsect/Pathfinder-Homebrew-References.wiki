@@ -42,13 +42,15 @@ Successfully passing a Knowledge (Arcana) DC 15 will grant a +2 bonus to the rep
 
 The driver of the engine may make a Craft (Alchemy) check to increase the acceleration of the engine above its normal levels.  The DC of this check has a base of 5 and increases by 5 for every 1-mi/hr/s above the safe acceleration.  If the driver fails this check by 5 or more, the engine will gain the _broken_ condition.  If the driver fails this check by 10 or more, the engine will become ruined beyond repair and will explode, the explosion will be based on the following table:
 
-|DC Miss|Radius|Damage|Additional Effects|
-|---|---|---|---|
-|10|10m|1d8|Engine Ruined|
-|15|15m|3d8|Engine Ruined, Locomotive Damaged|
-|20|20m|5d8|Locomotive Destroyed|
-|25|25m|7d8|Locomotive Destroyed, Tender Destroyed|
-|30|30m|9d8|Locomotive Destroyed, Tender Destroyed|
+|DC Miss|Damage|
+|---|---|
+|10||2d8|
+|15|48|
+|20|6d8|
+|25|8d8|
+|30|10d8|
+
+The explosion resembles the [Detonate](http://paizo.com/pathfinderRPG/prd/advancedPlayersGuide/spells/detonate.html) spell, dealing fire damage to everything within 15-ft and half of its damage to everything within 30-ft.  Damage caused by this explosion will ignore hardness for cars.
 
 ### Arcane Engine
 
