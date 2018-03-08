@@ -5,8 +5,7 @@ Short Passenger cars can be specialized as rooms and have a foot print of 15x40-
 |Bare|8|5|60|+3|-0.1-mi/hr/s|100gp|
 |Light |8|5|120|+2|-0.2-mi/hr/s|200 gp|
 |Medium |6|8|240|+1|-0.3-mi/hr/s|300 gp|
-|Heavy |4|10|360|+0|-0.4-mi/hr/s|400 gp|
-
+|Heavy |4|10|480|+0|-0.4-mi/hr/s|400 gp|
 
 ### Models
 
