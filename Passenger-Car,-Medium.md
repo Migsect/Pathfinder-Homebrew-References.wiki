@@ -2,11 +2,10 @@ Medium Passenger cars can be specialized as rooms and have a foot print of 15x60
 
 |Type|AC|Hardness|Hit points|Base Save|Accel|Cost|
 |---|---|---|---|---|---|---|
-|Bare|8|5|80|+3|-0.1-mi/hr/s|150gp|
-|Light |8|5|160|+2|-0.2-mi/hr/s|250 gp|
-|Medium |6|8|320|+1|-0.3-mi/hr/s|350 gp|
-|Heavy |4|10|480|+0|-0.4-mi/hr/s|450 gp|
-
+|Bare|8|5|80|+3|-0.2-mi/hr/s|150gp|
+|Light |8|5|160|+2|-0.3-mi/hr/s|250 gp|
+|Medium |6|8|320|+1|-0.4-mi/hr/s|350 gp|
+|Heavy |4|10|640|+0|-0.5-mi/hr/s|450 gp|
 
 ### Models
 
