@@ -9,4 +9,4 @@ A tank car can hold liquids within a cylindrical tank. These tanks can be any of
 
 ### Models
 
-![Basic Model](https://github.com/Migsect/Pathfinder-Homebrew-References/blob/master/images/trains/freight_tank.jpg)
+![Basic Model](https://github.com/Migsect/Pathfinder-Homebrew-References/blob/master/images/trains/freight_fluids.jpg)
