@@ -38,6 +38,18 @@ Repairing an alchemical engine requires the Craft (Alchemy) skill.  Making a Kno
 
 Successfully passing a Knowledge (Arcana) DC 15 will grant a +2 bonus to the repair check.  Every addition 5-over will grant an additional +2 bonus to the repair check.
 
+#### Turbocharge
+
+The driver of the engine may make a Craft (Alchemy) check to increase the acceleration of the engine above its normal levels.  The DC of this check has a base of 5 and increases by 5 for every 1-mi/hr/s above the safe acceleration.  If the driver fails this check by 5 or more, the engine will gain the _broken_ condition.  If the driver fails this check by 10 or more, the engine will become ruined beyond repair and will explode, the explosion will be based on the following table:
+
+|DC Miss|Radius|Damage|Additional Effects|
+|---|---|---|
+|10|10m|1d8|Engine Ruined|
+|15|15m|3d8|Engine Ruined, Locomotive Damaged|
+|20|20m|5d8|Locomotive Destroyed|
+|25|25m|7d8|Locomotive Destroyed, Tender Destroyed|
+|30|30m|9d8|Locomotive Destroyed, Tender Destroyed|
+
 ### Arcane Engine
 
 Magic can be used make engines that run without the need for fuel.  However due to the nature of producing work through magical means, heat can build up in the magical mechanism producing the work that drives the train forward.  As such, most arcane engines are cooled using water.
@@ -50,6 +62,16 @@ Magic can be used make engines that run without the need for fuel.  However due 
 |4|60-mph (75-ft/s)|4-mi/hr/s|2000 gal|2750 gp|
 |5|70-mph (90-ft/s)|5-mi/hr/s|2500 gal|3250 gp|
 
+#### Repair
+
 Repairing an arcane engine requires the a Craft (Mechanical) skills.  Making a Knowledge (Arcana) or Knowledge (Engineering) check can help diagnose the problem and grant bonuses to repair checks.
 
 Successfully passing a Knowledge (Arcana) DC 15 will grant a +2 bonus to the repair check.  Every addition 5-over will grant an additional +2 bonus to the repair check.
+
+#### Un-cooled Running
+
+Arcane engines can run without water and make use of air cooling, however they will need to shut down completely in order to cool down to safe levels.  
+
+An arcane engine can run without 500-gallons of coolant before it will be at risk of overheating.  If an engine continues to run without coolant, it has a 10% chance of becoming broken for every 500-gallons of missing coolant.  If it is broken and continues to run without coolant, it will have a 20% chance of becoming ruined far beyond repair and will cease to work.
+
+For every 500-gallons of running without coolant, it will take 1-hour for the engine to cool down.
