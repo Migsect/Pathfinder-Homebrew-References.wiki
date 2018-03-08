@@ -16,3 +16,4 @@ On this page you will find a list of all
 * [[Neck-Slot|Items;Neck-Slot]] : This consists of amulets, brooches, medallions, necklaces, periapts, scarabs, and other items that can be worn around the neck or fastened to a cloak.
 * [[Shoulders-Slot|Items;Shoulders-Slot]] : This consists of capes, cloaks, cords, mantels, pauldrons, shawls, stoles, wings, and other items that can be worn on the shoulders.
 * [[Wrists-Slot|Items;Wrists-Slot]] : This consists of armbands, bracelets, bracers, gauntlets, manacles, shackles, vambraces, and other items that can worn over the wrists.
+* [[Vehicles|Items;Vehicles]] : This consists of any vehicles (not equip-able but still items) 
