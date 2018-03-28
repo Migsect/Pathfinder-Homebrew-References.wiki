@@ -58,11 +58,11 @@ Magic can be used make engines that run without the need for fuel.  However due 
 
 |Tier|Max-Speed|Acceleration|Water/hr|Cost|
 |---|---|---|---|---|
-|1|30-mph (30-ft/s)|1-mi/hr/s|500 gal|1250 gp|
-|2|40-mph (45-ft/s)|2-mi/hr/s|1000 gal|1750 gp|
-|3|50-mph (60-ft/s)|3-mi/hr/s|1500 gal|2250 gp|
-|4|60-mph (75-ft/s)|4-mi/hr/s|2000 gal|2750 gp|
-|5|70-mph (90-ft/s)|5-mi/hr/s|2500 gal|3250 gp|
+|1|30-mph (30-ft/s)|1-mi/hr/s|500 gal|1500 gp|
+|2|40-mph (45-ft/s)|2-mi/hr/s|1000 gal|2000 gp|
+|3|50-mph (60-ft/s)|3-mi/hr/s|1500 gal|2500 gp|
+|4|60-mph (75-ft/s)|4-mi/hr/s|2000 gal|3000 gp|
+|5|70-mph (90-ft/s)|5-mi/hr/s|2500 gal|3500 gp|
 
 #### Repair
 
