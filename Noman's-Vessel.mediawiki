@@ -10,6 +10,12 @@ Noman’s Vessel is a chaotic mess of artistry, welcoming, and a close knit comm
 
 The vessel is largely managed by “Families”, albeit non biological.  Additionally, there are very little barriers which define who is in a family and who isn’t.  Families are largely self governing and self supporting and as a result, no one goes hungry or alone for a night.
 
+## Physical Description
+
+Noman's vessel is a train that can support the population of a small city.  Additionally, it has many structures (locked and secured as well) that hint back to a prior age.  
+
+The sides of the trains are painted with beautiful murals or overlapped graffiti.  The inside buildings and structures are somewhat built chaotically with a wide range of qualities of structures.  Some structures are newly constructed, making use of stone and wood sourced from the forest farms on the top floor, others are simply tents. Some of the structures constructed of metal are remnants of the prior age and are re-purposed for living. 
+
 = Statistics =
 
 '''Name''': Noman's Vessel<br>
