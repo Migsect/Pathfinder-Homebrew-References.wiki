@@ -4,3 +4,6 @@ Welcome to the Pathfinder-Homebrew-References wiki!
 * [[Items]]
 * [[Mechanics]]
 * [[Rule Adjustments]]
+
+# Lore
+* [[Cities]]
