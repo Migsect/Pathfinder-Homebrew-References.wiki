@@ -101,7 +101,7 @@ Dozens of markets are dotted around the vessel, organized not by any governing b
 === Quick Shopping ===
 Here is a list of what is ''always'' Available in town (and don't use searches):
 * All [https://www.d20pfsrd.com/equipment/weapons/#weapons-simple simple] and [https://www.d20pfsrd.com/equipment/weapons/#weapons-martial martial] weapons.
-* All [https://www.d20pfsrd.com/equipment/weapons/firearms early firearms]
+* All [https://www.d20pfsrd.com/equipment/weapons/firearms early firearms] that are below forth base-value for one-handed, below half base-value for two-handed weapons. You can search for better value but they follow the search rules for magic items.
 * All 1st- and 2nd-Level [http://www.d20pfsrd.com/magic-items/potions/ potions].
 * All 1st-, 2nd-, and 3rd-Level [http://www.d20pfsrd.com/magic-items/scrolls/ scrolls].
 * All 1st-Level [http://www.d20pfsrd.com/magic-items/wands/ wands].
