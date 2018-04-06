@@ -1,0 +1,3 @@
+'''Aura''' faint transmutation; '''CL''' 9st; '''Slot''' None; '''Price''' 16,200 gp; '''Weight''' 1/16-lb.
+
+== Description ==
