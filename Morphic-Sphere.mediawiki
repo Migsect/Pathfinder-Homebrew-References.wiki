@@ -7,7 +7,7 @@ __TOC__
 '''Aura''' strong presence; '''CL''' Varies; '''Slot''' Varies; '''Weight''' Varies.
 
 == Description ==
-This item at first appears to be a simple sphere about the size of a basket ball.  There is a circular cavity that can fit a [[Anima Stone]] within it which will cause it to change into a different item.  The item is sentient and will guide the user into how to make use of it.  The first weapon or item will always have a +1 enhancement bonus.
+This item at first appears to be a simple sphere about the size of a basket ball.  There is a circular cavity that can fit a [[Anima Stones|Anima Stone]] within it which will cause it to change into a different item.  The item is sentient and will guide the user into how to make use of it.  The first weapon or item will always have a +1 enhancement bonus.
 
 The caster level of the weapon is already 3 plus the caster level of the weapon it mimics.
 
