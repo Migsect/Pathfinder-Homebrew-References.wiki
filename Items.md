@@ -1,6 +1,10 @@
 On this page you will find a list of all 
 
-# Item Entry Lists
+# Custom Artifacts
+
+* [[Morphic Sphere]]
+
+# Custom Items
 * [[Equipable|Items;Equipable]] : This consists of weapons, tools, and other items that are primarily held in the hand.
 * [[Misc|Items;Misc]] : This consists of items that are not equipped into slots and may include materials.
 * [[Consumable|Items;Consumable]] : This consists of items that are can be consumed (permanently or limited).
