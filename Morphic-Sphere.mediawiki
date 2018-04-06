@@ -83,3 +83,10 @@ The item just wants to help people in anyway it can.
 Taking the form of a cooking knife, it can actually be convinced to take any form that has a good case.  
 
 As a free action, the item adds a temporary 1d4 charisma mod to its wielder until the next round.  Every day this ability can be activated for every 3 caster levels the item has.
+
+== Convincing the Sphere ==
+
+The item can be convinced to take the shape of any item, however it will only be convinced if it meets its goals and be shown a representation of the item.  Additionally, if a player wants to replace the stone, they must convince it to accept the new stone with a DC 10+CL diplomacy check where the CL is the CL of the item it represents. If this check fails, one needs to wait a day to try again.
+
+Also the weapon can be convinced to upgrade its form but requires a DC10+CL of the item it is being convinced to become.  It must meet the item's wants as well and needs a convincing argument of how this reaches the item’s goals.  If this check fails, one needs to wait a day to try again.
+
